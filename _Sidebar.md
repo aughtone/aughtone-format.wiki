@@ -9,6 +9,7 @@
   - [Time-zone names from the platform](Decisions-ADR-0005-Time-Zone-Names-From-The-Platform)
   - [Astronomy and calendar modules](Decisions-ADR-0006-Astronomy-And-Calendar-Modules)
   - [Chinese and Korean calendars not taken from ICU](Decisions-ADR-0007-Chinese-Calendar-Not-From-Icu)
+  - [Number and money formatting stay in :readable](Decisions-ADR-0008-Number-And-Money-Formatting-Stay-In-Readable)
 - **[Developer Guides](Guides)**
   - [Developer Guide](Guides-DOC-0005-Developer-Guide)
 - **[Product Requirements](Requirements)**
